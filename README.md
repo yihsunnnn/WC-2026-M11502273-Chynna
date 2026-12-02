@@ -40,3 +40,11 @@ In this lab,you will compare three 5-second UDP iperf3 tests. You will learn how
      - Students will observe and analyze the communication between different network components, including CU, DU, 5G Core and UEs. The lab also introduces important protocols such as F1AP, NGAP, GTP, RLC, and E2AP.
     -  delivery: [Lab4](https://github.com/yihsunnnn/WC-2026-M11502273-Chynna/blob/db554f1eb19f3c16227a1aa672e34d7f546fa5b3/LAB4/Lab4.md)
     -  [ ] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLScz-Kt_9ArkXOl8sG99549xqGK7W7vAqoY4lbbc3ph03zvFaw/viewform?usp=publish-editor) 
+
+- **LAB5 
+    -  delivery: [Lab5](https://github.com/yihsunnnn/WC-2026-M11502273-Chynna/blob/a846ab3b5baf112a3fefebb30609c52c33b8b754/LAB5/Lab5.md)
+  
+- **LAB6 : 
+    -  delivery: [Lab6](https://github.com/yihsunnnn/WC-2026-M11502273-Chynna/blob/a846ab3b5baf112a3fefebb30609c52c33b8b754/LAB6/lab6.md)
+    
+    
